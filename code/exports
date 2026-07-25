@@ -1,0 +1,6 @@
+# /etc/exports: the access control list for filesystems which may be exported
+# to NFS clients.  See exports(5).
+#
+# Restrict the NAS export to the lab VPC CIDR only (equivalent of LUN
+# masking on the NAS side).
+/srv/nas_share 172.31.0.0/16(rw,sync,no_subtree_check)
